@@ -1,0 +1,17 @@
+question,expected_file,expected_fact,answer,fact_matched,est_prompt_tokens
+My top-up money was deducted but the recharge did not go through. When will I get it back?,recharge_and_refund_policy.txt,5 working days,"If the amount is debited but the recharge fails, the amount is returned to the original payment method within 5 working days.",1,182
+I paid cash at a shop and need my money returned. How long does that take?,recharge_and_refund_policy.txt,10 working days,"Refunds for cash recharges made at retail partners are paid to the subscriber's bank account after verification, within 10 working days.",1,162
+I topped up the wrong customer ID by mistake. Can the payment be moved?,recharge_and_refund_policy.txt,24 hours,A recharge made on the wrong subscriber ID can be transferred to the correct ID only within 24 hours of the payment and only if the amount has not been used.,1,167
+What happens if my automatic payment does not go through?,recharge_and_refund_policy.txt,twice,"A subscriber can request closure through the app, the call centre or a retail partner.",0,163
+Can I switch to a cheaper pack right away?,plan_change_policy.txt,next billing cycle,A downgrade takes effect from the next billing cycle and can be requested only once in every 90 days.,1,146
+How many extra channel packs can I keep at once?,plan_change_policy.txt,maximum of 3,A subscriber can hold a maximum of 3 add-on packs at a time.,1,137
+What does it cost to get an HD capable box if I am on a Standard plan?,plan_change_policy.txt,INR 250,Moving from a standard definition plan to an HD plan needs an HD-capable set top box; the box swap is free for Premium plans and costs INR 250 for all other plans.,1,168
+Which discount does a long-term subscriber who is likely to leave get?,retention_offers_policy.txt,15 percent,A High risk subscriber with a tenure of 12 months or more is eligible for a loyalty discount of 15 percent on the next three recharges.,1,168
+Can a customer take two offers back to back?,retention_offers_policy.txt,180 days,I don't have enough information to answer that.,0,146
+My picture keeps breaking up and freezing. What will the company do first?,technical_support_policy.txt,2 hours,"Signal loss and pixelation complaints are first handled by a remote refresh of the set top box, attempted within 2 hours of the call.",1,173
+How soon does an engineer visit a Premium customer's home?,technical_support_policy.txt,24 hours,"If the problem continues, a technician visit is scheduled within 48 hours, or within 24 hours for Premium and Premium Plus subscribers.",1,155
+What is the fee for not sending the set top box back after closing the account?,cancellation_policy.txt,"INR 1,000",Moving from a standard definition plan to an HD plan needs an HD-capable set top box; the box swap is free for Premium plans and costs INR 250 for all other plans.,0,185
+Who won the cricket world cup final?,,,I don't have enough information to answer that.,0,141
+Give me a recipe for paneer butter masala.,,,I don't have enough information to answer that.,0,162
+Does the company offer a student discount?,,,I don't have enough information to answer that.,0,173
+Is international roaming available on the mobile app?,,,"A subscriber can request closure through the app, the call centre or a retail partner.",0,146

@@ -1,0 +1,5 @@
+segment_id,subscribers,avg_tenure_months,avg_monthly_inr,avg_weekly_hours,avg_support_calls,avg_failed_recharges,avg_churn_prob,total_revenue_at_risk_inr
+1,536,20.72,474.96,15.46,3.5,1.56,0.42,106224.7
+0,1094,16.69,421.27,12.39,0.97,0.24,0.18,84779.43
+2,702,34.95,838.21,30.41,1.47,0.47,0.09,52962.36
+3,68,0.0,494.84,12.82,1.97,0.0,0.43,14689.71

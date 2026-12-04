@@ -1,0 +1,16 @@
+subscriber_id,city,plan_id,plan_name,tenure_months,monthly_recharge_inr,hours_watched_per_week,support_calls_90d,rech_failed_cnt,segment_id,churn_prob,risk_band,revenue_at_risk_inr
+TP01420,Pune,P06,Premium Plus,3,999,14.5,5,2.0,1,0.7896,High,788.84
+TP00085,Mumbai,P06,Premium Plus,42,1097,19.2,5,3.0,1,0.7087,High,777.46
+TP01647,Mumbai,P06,Premium Plus,2,999,17.5,4,1.0,1,0.7388,High,738.06
+TP02246,Delhi,P05,Premium,1,848,10.0,5,1.0,1,0.7917,High,671.32
+TP00770,Delhi,P06,Premium Plus,40,1048,31.5,6,3.0,1,0.6384,High,669.06
+TP00198,Kolkata,P06,Premium Plus,36,1097,38.0,5,3.0,1,0.596,High,653.78
+TP00666,Bengaluru,P05,Premium,14,799,20.3,5,4.0,1,0.7745,High,618.83
+TP00453,Mumbai,P06,Premium Plus,6,999,7.4,5,1.0,1,0.6172,High,616.59
+TP00387,Delhi,P05,Premium,25,946,34.7,5,5.0,1,0.6499,High,614.82
+TP00986,Pune,P05,Premium,0,848,12.7,4,0.0,3,0.7108,High,602.75
+TP00260,Hyderabad,P05,Premium,0,848,13.4,4,0.0,3,0.7079,High,600.28
+TP01251,Delhi,P05,Premium,9,897,27.5,4,3.0,1,0.6533,High,586.04
+TP00798,Hyderabad,P05,Premium,13,848,26.7,5,3.0,1,0.6743,High,571.77
+TP00994,Delhi,P05,Premium,2,848,18.0,3,1.0,1,0.6708,High,568.85
+TP01620,Kolkata,P05,Premium,5,848,12.3,4,1.0,1,0.6701,High,568.22
